@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="CET2007_Week9_Workshop/CET2007_Week9_Workshop.csproj" />
+  <Project Path="CET2007_Week9_Workshop/Exercise_1.csproj" Id="5dc602fd-3fc0-455d-932f-3df174a416c9" />
+  <Project Path="Exercise_2/Exercise_2.csproj" Id="5de8ad8a-1943-461a-ac0b-637ac71963dc" />
+  <Project Path="Exercise_3/Exercise_3.csproj" Id="713f3c4d-257d-4ebd-b38f-aa0cecadcebf" />
 </Solution>
